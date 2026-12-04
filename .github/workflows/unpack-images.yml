@@ -24,5 +24,6 @@ jobs:
           git add images/opening-black-white.webp images/letter-warm.webp
           if ! git diff --cached --quiet; then
             git commit -m "Add optimized Valentine website images"
+            git pull --rebase origin main
             git push
           fi
